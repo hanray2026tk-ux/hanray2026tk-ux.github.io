@@ -33,7 +33,7 @@
   var T = IS_EN ? {
     submit: 'Write', submitting: 'Submitting...', ok: 'OK',
     msgPlaceholder: 'Please enter your content',
-    uploadHint: 'To send photos or documents, please contact us via <a href="https://wa.me/8618667872626" target="_blank" rel="noopener">WhatsApp</a>.',
+    uploadHint: 'To send photos or documents, please contact us via <a href="https://wa.me/8613730919130" target="_blank" rel="noopener">WhatsApp</a>.',
     namePlaceholder: 'Enter your name',
     titlePlaceholder: 'Enter a title',
     errName: 'Please enter your name.',
