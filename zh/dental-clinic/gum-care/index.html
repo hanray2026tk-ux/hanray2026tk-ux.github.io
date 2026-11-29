@@ -371,6 +371,43 @@
 .dcx-env-fig img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
 .dcx-env-fig figcaption{margin-top:10px;font-size:11.5px;letter-spacing:.1em;color:#8b8479;border-top:1px solid var(--hair);padding-top:8px}
 @media(max-width:760px){.dcx-env-grid{grid-template-columns:1fr;gap:22px}.dc-sec{padding:64px 0}}
+/* ---- refinement ---- */
+.dc-main{position:relative}
+.dc-main::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:6;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/><feColorMatrix type='saturate' values='0'/></filter><rect width='180' height='180' filter='url(%23n)' opacity='.55'/></svg>");background-size:180px 180px}
+.dc-p{font-size:14.5px;line-height:2;color:#4a4741;max-width:780px}
+.dc-sec.alt{background:var(--paper)}
+.dcx-sec .dcx-h2,.dcx-env .dcx-h2{color:#141414}
+.dc-note{font-size:11.5px;letter-spacing:.02em;color:#9b9489}
+.dc-grid{gap:0;border-top:1px solid var(--hair);margin-top:32px}
+.dc-card{background:none;border:0;border-bottom:1px solid var(--hair);border-radius:0!important;padding:24px 24px 26px 0;box-shadow:none}
+.dc-card h3{font-family:Georgia,"Times New Roman","Songti SC",serif;font-size:16.5px;font-weight:500;letter-spacing:.01em;color:#141414}
+.dc-card p{margin-top:8px;font-size:13px;line-height:1.9;color:#6d6a63;max-width:330px}
+@media(min-width:1024px){.dc-card{padding-right:34px}}
+.dc-step{padding:22px 0}
+.dc-step h3{font-weight:600;font-size:15.5px;letter-spacing:.01em}
+.dc-step p{font-size:13px;line-height:1.85;color:#6d6a63}
+.dc-num{width:34px;height:34px;flex:0 0 34px;font-size:12px;letter-spacing:.04em}
+.dc-rel{gap:0;border-top:1px solid var(--hair);margin-top:26px}
+.dc-rel a{border:0;border-bottom:1px solid var(--hair);border-radius:0!important;padding:20px 40px 20px 0;position:relative;background:none;box-shadow:none;transition:padding .25s ease}
+.dc-rel a::after{content:"\2192";position:absolute;right:8px;top:23px;color:#b3aa9c;font-size:14px;transition:transform .25s ease,color .25s ease}
+.dc-rel a:hover{padding-left:6px}
+.dc-rel a:hover::after{transform:translateX(4px);color:#141414}
+.dc-rel a b{font-family:Georgia,"Songti SC",serif;font-size:17px;font-weight:500;color:#141414}
+.dc-rel a span{display:block;margin-top:5px;font-size:11.5px;letter-spacing:.04em;color:#8b8479}
+.dc-hv-kicker::before{content:"";display:inline-block;width:26px;height:1px;background:#b3aa9c;margin-right:12px;vertical-align:middle}
+.dc-hv-tag{background:none;border:1px solid rgba(20,20,20,.28);color:#3f3a33;letter-spacing:.14em}
+.dc-hv-media img,.dc-pcard img,.dcx-case img,.dcx-ba-photo>img,.dcx-env-fig img,.dca-fig img,.dcx-exp-col img,.dcx-care-card img{filter:saturate(.9) contrast(1.03) brightness(.99)}
+.dcx-cert img{height:132px;border:0;background:none;padding:0;object-fit:contain}
+.dcx-cert figcaption{font-size:10.5px;line-height:1.55;letter-spacing:.03em;color:#8b8479;margin-top:10px}
+.dcx-certs{margin-top:38px;align-items:flex-start}
+@media(min-width:1024px){.dcx-certs{gap:18px}.dcx-cert{width:calc((100% - 90px)/6)}}
+.dcx-care-card::after{background:linear-gradient(180deg,rgba(0,0,0,.06) 0%,rgba(0,0,0,.32) 45%,rgba(0,0,0,.72) 100%)}
+.dcx-care-txt strong{font-family:Georgia,"Songti SC",serif;font-weight:500;font-size:16px;letter-spacing:.01em}
+.dcx-care-txt span{font-size:12px;line-height:1.75}
+.dcx-case-logo{display:none}
+.dcx-case-tag{position:absolute;left:14px;top:14px;z-index:2;padding:5px 10px;border:1px solid rgba(255,255,255,.55);color:#fff;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;background:rgba(0,0,0,.14)}
+.dc-pcard-txt em{letter-spacing:.05em}
+@media(max-width:760px){.dc-card{padding-right:0}}
 </style>
 </head>
 <body>
@@ -404,7 +441,7 @@
       </div>
       <div class="dcx-car" data-car>
         <button type="button" class="dcx-car-btn prev" aria-label="上一张" data-dir="-1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <div class="dcx-car-track"><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-gum.jpg" alt="牙周与基础治疗 案例" loading="lazy" decoding="async"><img class="dcx-case-logo" src="../../../assets/dental/logo-white.png" alt="凡是与美" loading="lazy" decoding="async"><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">牙周治疗 · 牙龈炎症</div></div></div><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-implant.jpg" alt="种植牙 案例" loading="lazy" decoding="async"><img class="dcx-case-logo" src="../../../assets/dental/logo-white.png" alt="凡是与美" loading="lazy" decoding="async"><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">种植牙 · 单颗缺失修复</div></div></div><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-orthodontics.jpg" alt="牙齿矫正 案例" loading="lazy" decoding="async"><img class="dcx-case-logo" src="../../../assets/dental/logo-white.png" alt="凡是与美" loading="lazy" decoding="async"><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">牙齿矫正 · 前牙拥挤</div></div></div><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-veneers.jpg" alt="瓷贴面与全瓷冠 案例" loading="lazy" decoding="async"><img class="dcx-case-logo" src="../../../assets/dental/logo-white.png" alt="凡是与美" loading="lazy" decoding="async"><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">瓷贴面 · 前牙间隙</div></div></div></div>
+        <div class="dcx-car-track"><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-gum.jpg" alt="牙周与基础治疗 案例" loading="lazy" decoding="async"><span class="dcx-case-tag">案例</span><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">牙周治疗 · 牙龈炎症</div></div></div><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-implant.jpg" alt="种植牙 案例" loading="lazy" decoding="async"><span class="dcx-case-tag">案例</span><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">种植牙 · 单颗缺失修复</div></div></div><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-orthodontics.jpg" alt="牙齿矫正 案例" loading="lazy" decoding="async"><span class="dcx-case-tag">案例</span><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">牙齿矫正 · 前牙拥挤</div></div></div><div class="dcx-car-slide dcs-case-slide"><div class="dcx-case"><img src="../../../assets/dental/case-veneers.jpg" alt="瓷贴面与全瓷冠 案例" loading="lazy" decoding="async"><span class="dcx-case-tag">案例</span><span class="dcx-case-shade" aria-hidden="true"></span><div class="dcx-case-cap">瓷贴面 · 前牙间隙</div></div></div></div>
         <button type="button" class="dcx-car-btn next" aria-label="下一张" data-dir="1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
         <div class="dcx-car-dots" aria-hidden="true"></div>
       </div>
@@ -475,7 +512,7 @@
   <section class="dcx dcx-sec" id="dcx-ba" style="padding-top:0">
     <div class="dcx-inner">
       <div class="dcx-head">
-        <h2 class="dcx-h2">凡是与美 术前术后对比</h2>
+        <h2 class="dcx-h2">凡是与美术前术后对比</h2>
         <p class="dcx-sub">同一牙位的治疗前后示意，左右滑动查看更多。</p>
       </div>
       <div class="dcx-car" data-car>
