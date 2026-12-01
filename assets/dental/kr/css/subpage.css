@@ -191,3 +191,6 @@ body.page{background:#fff;}
 .dcx-ba-photo>img{width:100%!important;height:100%!important;object-fit:contain!important;background:#fff!important;}
 /* 专业评估：竖图取上半部主体 */
 .dca-fig img{object-position:50% 32%!important;}
+/* 术前术后轮播：整卡可点击跳转手术评价 */
+.dcx-ba-link{display:block!important;height:100%;color:inherit!important;text-decoration:none!important;cursor:pointer;}
+.dcx-ba-link:hover .dcx-ba-photo{opacity:.94;transition:opacity .2s;}
