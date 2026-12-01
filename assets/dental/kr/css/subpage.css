@@ -200,3 +200,10 @@ body.page{background:#fff;}
 .dcx-case-link .dcx-case{width:100%!important;height:100%!important;aspect-ratio:auto!important;}
 .dcx-case-link .dcx-case img{width:100%!important;height:100%!important;object-fit:cover!important;}
 .dcx-case-link:hover .dcx-case img{transform:scale(1.02);transition:transform .25s;}
+
+/* 真实案例轮播：卡片无缝拼接，中间清晰、两侧半透明阴影 */
+#dcx-cases .dcx-car-track{gap:0!important;}
+#dcx-cases .dcx-car-slide{position:relative;opacity:1!important;filter:none!important;}
+#dcx-cases .dcx-car-slide::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55);transition:opacity .3s ease;pointer-events:none;z-index:5;}
+#dcx-cases .dcx-car-slide.is-on::after{opacity:0;}
+#dcx-cases .dcx-case{border-radius:0!important;}
