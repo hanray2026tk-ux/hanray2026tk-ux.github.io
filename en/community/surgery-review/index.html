@@ -147,14 +147,12 @@ $RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))
     fill(r); root.hidden=false;
     for(var hi=0;hi<hideEls.length;hi++){hideEls[hi].style.display='none';}
     if(listWrap){var g=listWrap.closest('[data-fs-grid-wrap]')||listWrap.parentNode; g.style.display='none';}
-    document.body.style.overflow='hidden';
     window.scrollTo({top:0,behavior:'auto'});
   }
   function close(){
     root.hidden=true;
     for(var hi=0;hi<hideEls.length;hi++){hideEls[hi].style.display='';}
     if(listWrap){var g=listWrap.closest('[data-fs-grid-wrap]')||listWrap.parentNode; g.style.display='';}
-    document.body.style.overflow='';
   }
   document.addEventListener('click',function(e){
     var card=e.target.closest?e.target.closest('[data-fs-case]'):null;
