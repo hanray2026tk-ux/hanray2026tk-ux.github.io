@@ -185,5 +185,9 @@ body.page{background:#fff;}
 /* 术前术后：单图铺满，避免右侧留黑 */
 .dcx-ba-photo{grid-template-columns:1fr!important;background:#f4f6f8!important;}
 .dcx-ba-card{background:#f4f6f8!important;}
+/* 术前术后：统一为正方形画幅，对比图完整显示不裁切 */
+.dcx-ba-card{aspect-ratio:auto!important;height:auto!important;}
+.dcx-ba-photo{aspect-ratio:1/1!important;overflow:hidden!important;}
+.dcx-ba-photo>img{width:100%!important;height:100%!important;object-fit:contain!important;background:#fff!important;}
 /* 专业评估：竖图取上半部主体 */
 .dca-fig img{object-position:50% 32%!important;}
