@@ -181,3 +181,9 @@ body.page{background:#fff;}
 .dcx-ba-photo{display:block!important;aspect-ratio:auto!important;}
 .dcx-ba-photo>img{width:100%!important;height:auto!important;display:block;object-fit:unset!important;}
 .dcx-ba-photo.is-vert .dcx-ba-tag.after{left:12px!important;top:calc(50% + 12px)!important;bottom:auto!important;}
+
+/* 术前术后：单图铺满，避免右侧留黑 */
+.dcx-ba-photo{grid-template-columns:1fr!important;background:#f4f6f8!important;}
+.dcx-ba-card{background:#f4f6f8!important;}
+/* 专业评估：竖图取上半部主体 */
+.dca-fig img{object-position:50% 32%!important;}
