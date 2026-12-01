@@ -176,3 +176,8 @@ body.page{background:#fff;}
   .dc-h2,.dcx-h2,.dcx-h{font-size:23px!important;}
   .u-foot-grid{grid-template-columns:1fr;}
 }
+
+/* 术前术后：整张对比图 */
+.dcx-ba-photo{display:block!important;aspect-ratio:auto!important;}
+.dcx-ba-photo>img{width:100%!important;height:auto!important;display:block;object-fit:unset!important;}
+.dcx-ba-photo.is-vert .dcx-ba-tag.after{left:12px!important;top:calc(50% + 12px)!important;bottom:auto!important;}
