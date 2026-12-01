@@ -194,3 +194,7 @@ body.page{background:#fff;}
 /* 术前术后轮播：整卡可点击跳转手术评价 */
 .dcx-ba-link{display:block!important;height:100%;color:inherit!important;text-decoration:none!important;cursor:pointer;}
 .dcx-ba-link:hover .dcx-ba-photo{opacity:.94;transition:opacity .2s;}
+
+/* 真实案例轮播：整卡可点击跳转术前术后对比 */
+.dcx-case-link{display:block!important;color:inherit!important;text-decoration:none!important;cursor:pointer;}
+.dcx-case-link:hover .dcx-case img{transform:scale(1.02);transition:transform .25s;}
