@@ -196,5 +196,7 @@ body.page{background:#fff;}
 .dcx-ba-link:hover .dcx-ba-photo{opacity:.94;transition:opacity .2s;}
 
 /* 真实案例轮播：整卡可点击跳转术前术后对比 */
-.dcx-case-link{display:block!important;color:inherit!important;text-decoration:none!important;cursor:pointer;}
+.dcx-case-link{display:block!important;width:100%!important;aspect-ratio:342/428;color:inherit!important;text-decoration:none!important;cursor:pointer;}
+.dcx-case-link .dcx-case{width:100%!important;height:100%!important;aspect-ratio:auto!important;}
+.dcx-case-link .dcx-case img{width:100%!important;height:100%!important;object-fit:cover!important;}
 .dcx-case-link:hover .dcx-case img{transform:scale(1.02);transition:transform .25s;}
