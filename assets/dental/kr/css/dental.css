@@ -987,7 +987,7 @@
   color: #2891ce;
   border-bottom: 2px solid #95c6e4;
 }
-.dentist-box .dentist-text-box h3 {
+.dentist-box .dentist-text-box h3, .dentist-box .dentist-text-box h1 {
   color: #00306b;
   font-size: clamp(16px, 2.6vw, 50px);
   font-weight: bold;
@@ -1034,7 +1034,7 @@
   .dentist-box .dentist-text-box .label-text {
     font-size: clamp(12px, 4.3vw, 28px);
   }
-  .dentist-box .dentist-text-box h3 {
+  .dentist-box .dentist-text-box h3, .dentist-box .dentist-text-box h1 {
     font-size: clamp(16px, 6vw, 60px);
   }
   .dentist-box .dentist-text-box h5 {
