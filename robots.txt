@@ -2,7 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /editor/
 Disallow: /site-index.html
-Disallow: /en/community/id-blog/
 
 # AI / answer engines
 User-agent: GPTBot
