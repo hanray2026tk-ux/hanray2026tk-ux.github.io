@@ -1,0 +1,26 @@
+/* 凡是与美 · 费用构成与常见问题补充模块 */
+.fs-pvx{background:#fff;padding:60px 16px;border-top:1px solid #EDF1F3}
+.fs-pvx--alt{background:#F7FAFA}
+@media (min-width:1024px){.fs-pvx{padding:96px 24px}}
+.fs-pvx__inner{max-width:1180px;margin:0 auto}
+.fs-pvx__h2{margin:0 0 10px;font-size:clamp(23px,2.6vw,34px);line-height:1.32;font-weight:700;
+  letter-spacing:-.01em;color:#0097A4;text-align:center}
+.fs-pvx__sub{margin:0 0 28px;font-size:15px;line-height:1.65;color:#5b6770;text-align:center}
+.fs-pvx__tw{overflow-x:auto;border:1px solid #E3E9EC;border-radius:14px;-webkit-overflow-scrolling:touch}
+table.fs-pvx__tbl{width:100%;min-width:720px;border-collapse:collapse;background:#fff;font-size:14px}
+table.fs-pvx__tbl th{background:#0097A4;color:#fff;font-size:13px;font-weight:600;text-align:left;
+  padding:13px 16px;white-space:nowrap}
+table.fs-pvx__tbl td{padding:13px 16px;border-top:1px solid #EDF1F3;vertical-align:top;
+  color:#26343c;line-height:1.65}
+table.fs-pvx__tbl tr:nth-child(even) td{background:#FAFCFD}
+table.fs-pvx__tbl td:first-child{font-weight:600;color:#0f2a33;white-space:nowrap}
+.fs-pvx__note{margin:16px 0 0;font-size:13px;line-height:1.7;color:#7a848b}
+.fs-pvx__cta{text-align:center;margin-top:26px}
+.fs-pvx__cta a{display:inline-block;background:#0097A4;color:#fff;text-decoration:none;
+  padding:13px 30px;border-radius:999px;font-size:15px;font-weight:600}
+.fs-pvx__cta a:hover{background:#007e89}
+.fs-pvx__faq{border:1px solid #E3E9EC;border-radius:14px;overflow:hidden;background:#fff}
+.fs-pvx__row{padding:18px 22px;border-top:1px solid #EDF1F3}
+.fs-pvx__row:first-child{border-top:0}
+.fs-pvx__q{margin:0 0 8px;font-size:15px;font-weight:600;color:#0f2a33;line-height:1.55}
+.fs-pvx__a{margin:0;font-size:14px;line-height:1.75;color:#3d4a53}
