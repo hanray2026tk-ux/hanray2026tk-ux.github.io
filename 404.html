@@ -41,5 +41,53 @@
     </div>
   </div>
 </div>
-<script src="/media/form-bridge.js" defer></script></body>
+<script src="/media/form-bridge.js" defer></script><!-- fs-cookie-consent:start -->
+<div id="fs-cookie-bar" role="dialog" aria-live="polite" aria-label="Cookie 同意">
+<style>#fs-cookie-bar{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#fff;border-top:1px solid #e5e7eb;box-shadow:0 -6px 24px rgba(0,0,0,.12);font-family:inherit;padding:14px 16px;padding-bottom:calc(14px + env(safe-area-inset-bottom,0px))}
+#fs-cookie-bar .fs-cc-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px}
+#fs-cookie-bar .fs-cc-text{margin:0;flex:1;font-size:13px;line-height:1.65;color:#374151}
+#fs-cookie-bar .fs-cc-text a{color:#b45309;text-decoration:underline}
+#fs-cookie-bar .fs-cc-btns{display:flex;gap:10px;flex-shrink:0}
+#fs-cookie-bar .fs-cc-btn{appearance:none;border:1px solid #d1d5db;background:#fff;color:#374151;font-size:13px;line-height:1;padding:11px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;font-family:inherit}
+#fs-cookie-bar .fs-cc-btn.fs-cc-accept{background:#111827;border-color:#111827;color:#fff}
+#fs-cookie-bar .fs-cc-btn:hover{opacity:.85}
+@media (max-width:640px){#fs-cookie-bar .fs-cc-inner{flex-direction:column;align-items:stretch;gap:10px}#fs-cookie-bar .fs-cc-btns{justify-content:flex-end}#fs-cookie-bar .fs-cc-btn{flex:1;text-align:center}}</style>
+<div class="fs-cc-inner">
+<p class="fs-cc-text">我们使用 Cookie 来改善网站体验，并用于访问统计与广告投放。你可以选择接受或拒绝非必要 Cookie，选择会保存在本机浏览器中。详情见 <a href="/zh/protection-policy/">隐私政策</a>。</p>
+<div class="fs-cc-btns">
+<button type="button" class="fs-cc-btn fs-cc-reject" data-fs-cc="rejected">拒绝非必要</button>
+<button type="button" class="fs-cc-btn fs-cc-accept" data-fs-cc="accepted">全部接受</button>
+</div>
+</div>
+<script>(function(){
+  var KEY='fs_cookie_consent';
+  var bar=document.getElementById('fs-cookie-bar');
+  if(!bar) return;
+  var stored=null;
+  try{stored=localStorage.getItem(KEY);}catch(e){}
+  function updateConsent(val){
+    if(typeof window.gtag==='function'){
+      window.gtag('consent','update',{ad_storage:val==='accepted'?'granted':'denied',ad_user_data:val==='accepted'?'granted':'denied',ad_personalization:val==='accepted'?'granted':'denied',analytics_storage:val==='accepted'?'granted':'denied'});
+    }
+  }
+  if(stored==='accepted'||stored==='rejected'){
+    updateConsent(stored);
+    if(bar.parentNode) bar.parentNode.removeChild(bar);
+    return;
+  }
+  bar.querySelectorAll('[data-fs-cc]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var val=b.getAttribute('data-fs-cc');
+      try{localStorage.setItem(KEY,val);}catch(e){}
+      updateConsent(val);
+      bar.style.display='none';
+      var ev;
+      try{ev=new CustomEvent('fs-cookie-consent',{detail:val});}catch(e){}
+      if(ev) window.dispatchEvent(ev);
+    });
+  });
+})();</script>
+</div>
+<!-- fs-cookie-consent:end -->
+</body>
 </html>
