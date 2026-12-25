@@ -3,7 +3,7 @@
   if (window.__fsBridgeLoaded) return;
   window.__fsBridgeLoaded = true;
 
-  var API_HOST = 'api-en.idh-global.com';
+  var API_HOST = 'api.fanshiaesthetics.com';
   var WA_PHONE = '8618667872626';
   var WECHAT_ID = 'Fsym202681';
 
